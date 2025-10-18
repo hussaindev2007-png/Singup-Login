@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet"> -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(circle at top left, #0a0a0a, #000);
+      color: #fff;
+    }
+
+    .signup-box {
+      width: 400px;
+      padding: 45px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+      backdrop-filter: blur(15px);
+      text-align: center;
+    }
+
+    .signup-box h2 {
+      margin-bottom: 30px;
+      color: #0ff;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .input-box {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .input-box input {
+      width: 100%;
+      padding: 12px 15px;
+      border: none;
+      outline: none;
+      background: rgba(255, 255, 255, 0.1);
+      color: #0ff;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .input-box input:focus {
+      box-shadow: 0 0 10px #0ff;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #00ffff, #0077ff);
+      color: #000;
+      font-weight: 600;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: linear-gradient(90deg, #0077ff, #00ffff);
+      box-shadow: 0 0 15px #00ffff;
+    }
+
+    .links {
+      margin-top: 20px;
+      font-size: 14px;
+    }
+
+    .links a {
+      color: #0ff;
+      text-decoration: none;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="signup-box">
+    <h2>Sign Up</h2>
+    <form id="form">
+      <div class="input-box">
+        <input type="text" placeholder="Full Name" required >
+      </div>
+      <div class="input-box">
+        <input type="email" placeholder="Email" required id="email">
+      </div>
+      <div class="input-box">
+        <input type="password" placeholder="Password" required id="pass">
+      </div>
+      <div class="input-box">
+        <input type="password" placeholder="Confirm Password" required>
+      </div>
+      <button type="submit" class="btn">Create Account</button>
+      <div class="links">
+        <p>Already have an account? <a href="login.html">Login</a></p>
+      </div>
+    </form>
+  </div>
+  <script type="module" src="sing.js"></script>
+  <!-- <script type="module" src="./firbase.js"></script> -->
+</body>
+</html>
